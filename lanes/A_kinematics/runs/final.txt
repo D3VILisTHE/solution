@@ -1,0 +1,48 @@
+{
+ "blend": [
+  "e08_bctx:1",
+  "e09_cat_bctx:1"
+ ],
+ "raw": 0.2797,
+ "nested": 0.3806,
+ "insample": 0.3841,
+ "per_class": {
+  "cargo_transit": 0.594,
+  "tanker_transit": 0.52,
+  "sanctions_tanker": 0.332,
+  "at_anchor": 0.587,
+  "rendezvous_wait": 0.356,
+  "drifting_breakdown": 0.318,
+  "trawling": 0.662,
+  "longlining": 0.294,
+  "purse_seining": 0.7,
+  "research_survey": 0.174,
+  "mpa_fishing": 0.319,
+  "unlicensed_fishing": 0.227,
+  "fuel_transfer": 0.331,
+  "catch_transshipment": 0.301,
+  "rescue_assist": 0.347,
+  "gps_spoofing": 0.328,
+  "identity_swap": 0.159,
+  "going_dark": 0.3
+ }
+}
+saved /Users/medhanshbansal/comps/dark-fleet-round2/solution/submissions/A_kinematics_0.3806.csv
+tanker_transit         2167
+cargo_transit          2050
+at_anchor              1627
+trawling               1591
+longlining             1450
+research_survey        1397
+purse_seining          1397
+unlicensed_fishing     1322
+drifting_breakdown      750
+rendezvous_wait         520
+going_dark              162
+sanctions_tanker        116
+mpa_fishing             113
+catch_transshipment      91
+fuel_transfer            90
+rescue_assist            76
+gps_spoofing             61
+identity_swap            20

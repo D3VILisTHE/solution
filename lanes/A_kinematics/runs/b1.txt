@@ -1,0 +1,29 @@
+{
+ "blend": [
+  "e10_noise_s3:1",
+  "e09_cat_bctx:1"
+ ],
+ "raw": 0.2784,
+ "nested": 0.3799,
+ "insample": 0.3846,
+ "per_class": {
+  "cargo_transit": 0.596,
+  "tanker_transit": 0.52,
+  "sanctions_tanker": 0.332,
+  "at_anchor": 0.584,
+  "rendezvous_wait": 0.362,
+  "drifting_breakdown": 0.296,
+  "trawling": 0.661,
+  "longlining": 0.311,
+  "purse_seining": 0.682,
+  "research_survey": 0.197,
+  "mpa_fishing": 0.32,
+  "unlicensed_fishing": 0.217,
+  "fuel_transfer": 0.324,
+  "catch_transshipment": 0.292,
+  "rescue_assist": 0.361,
+  "gps_spoofing": 0.332,
+  "identity_swap": 0.163,
+  "going_dark": 0.29
+ }
+}

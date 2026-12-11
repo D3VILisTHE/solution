@@ -1,0 +1,51 @@
+ships moved to pair-group fold: 130
+n feats 505
+fold 0 0.3321
+fold 1 0.3396
+fold 2 0.3522
+fold 3 0.3417
+fold 4 0.3784
+[e06_pairfolds] OOF argmax 0.3504 | weights tuned in-sample 0.3738 | nested 0.3643
+cargo_transit          0.562
+tanker_transit         0.455
+sanctions_tanker       0.328
+at_anchor              0.626
+rendezvous_wait        0.307
+drifting_breakdown     0.321
+trawling               0.621
+longlining             0.294
+purse_seining          0.740
+research_survey        0.149
+mpa_fishing            0.322
+unlicensed_fishing     0.235
+fuel_transfer          0.335
+catch_transshipment    0.303
+rescue_assist          0.189
+gps_spoofing           0.332
+identity_swap          0.141
+going_dark             0.298
+B_lic_gear              34349.0
+A_template              30104.0
+C_sog_max               19042.0
+A_sogb_2.5_3.5          17353.0
+A_brg_cog_diff_p90      17304.0
+C_loiter_max_h          15466.0
+A_ns7_fishspeed         15325.0
+A_sog_p5                12701.0
+A_ns2_sog_before        12559.0
+C_loiter_frac           12488.0
+A_run_fast_n            12220.0
+A_vt_tanker             11968.0
+A_fishspeed_not7        10991.0
+B_sog_0.5_2             10435.0
+A_sog_cv                10084.0
+A_cp_gain                9797.0
+A_brg_cog_diff_med       9422.0
+C_mid                    9398.0
+A_sog_dsog_abs           8653.0
+A_cp_delta               8641.0
+A_sog_max                8474.0
+A_trawl_day              8224.0
+B_zone_d_first           7913.0
+A_elong                  7794.0
+B_pc_days_since_last     7686.0

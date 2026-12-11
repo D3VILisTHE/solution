@@ -1,0 +1,6 @@
+fold 0 argmax 0.3133 152s
+fold 1 argmax 0.3189 145s
+fold 2 argmax 0.3375 262s
+fold 3 argmax 0.3497 1989s
+fold 4 argmax 0.3469 1885s
+OOF argmax 0.3343

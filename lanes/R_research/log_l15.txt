@@ -1,0 +1,7 @@
+X (25000, 409)
+fold 0 43
+fold 1 85
+fold 2 130
+fold 3 173
+fold 4 219
+{"tag": "l15_s3", "argmax": 0.3175, "nested": 0.3801, "args": {"tag": "l15_s3", "c": false, "clean": null, "thr": 0.05, "seeds": 3, "leaves": 15, "ff": 0.5, "md": 50, "lr": 0.03, "extra": null}}

@@ -1,0 +1,38 @@
+{
+ "score": 0.35143652352243354,
+ "per_class": {
+  "cargo_transit": 0.5828,
+  "tanker_transit": 0.4374,
+  "sanctions_tanker": 0.3273,
+  "at_anchor": 0.6767,
+  "rendezvous_wait": 0.2526,
+  "drifting_breakdown": 0.3243,
+  "trawling": 0.62,
+  "longlining": 0.2868,
+  "purse_seining": 0.7126,
+  "research_survey": 0.0906,
+  "mpa_fishing": 0.3001,
+  "unlicensed_fishing": 0.2089,
+  "fuel_transfer": 0.3186,
+  "catch_transshipment": 0.283,
+  "rescue_assist": 0.2171,
+  "gps_spoofing": 0.3257,
+  "identity_swap": 0.0741,
+  "going_dark": 0.2872
+ },
+ "args": {
+  "tag": "e07_BplusA",
+  "drop": "SHIFT",
+  "te": false,
+  "seeds": 1,
+  "lr": 0.05,
+  "rounds": 450,
+  "leaves": 31,
+  "mcs": 40,
+  "ff": 0.5,
+  "cwpow": 1.0,
+  "l2": 3.0,
+  "model": "lgb",
+  "extra": "featA"
+ }
+}

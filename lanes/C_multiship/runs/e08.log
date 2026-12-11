@@ -1,0 +1,55 @@
+n feats 515
+fold 0 PL n 2396
+fold 0 0.3394
+fold 1 PL n 2335
+fold 1 0.3414
+fold 2 PL n 2306
+fold 2 0.3577
+fold 3 PL n 2428
+fold 3 0.3508
+fold 4 PL n 2422
+fold 4 0.3654
+[e08_plfold] OOF argmax 0.3515 | weights tuned in-sample 0.3766 | nested 0.3698
+cargo_transit          0.583
+tanker_transit         0.445
+sanctions_tanker       0.330
+at_anchor              0.641
+rendezvous_wait        0.307
+drifting_breakdown     0.321
+trawling               0.620
+longlining             0.325
+purse_seining          0.732
+research_survey        0.147
+mpa_fishing            0.320
+unlicensed_fishing     0.225
+fuel_transfer          0.338
+catch_transshipment    0.306
+rescue_assist          0.243
+gps_spoofing           0.332
+identity_swap          0.141
+going_dark             0.300
+B_lic_gear            42748.0
+B_sog_max             25280.0
+A_template            23751.0
+A_fishspeed_not7      22712.0
+A_vt_tanker           21999.0
+A_run_fast_n          21096.0
+B_zone_d_first        18762.0
+A_sog_p5              17705.0
+A_ns7_fishspeed       16750.0
+A_brg_cog_diff_p90    16167.0
+A_cp_gain             15701.0
+A_sog_cv              14332.0
+B_sog_0.5_2           13863.0
+C_loiter_frac         13674.0
+A_sogb_2.5_3.5        13553.0
+C_loiter_max_h        12924.0
+C_sog_max             12840.0
+C_mid                 11779.0
+A_elong               10885.0
+A_hd_cog_diff_p90      9361.0
+A_sog_dsog_abs         8987.0
+A_brg_cog_diff_med     7772.0
+A_drift_hd_cog         7613.0
+A_cp_delta             7362.0
+C_straight             6868.0

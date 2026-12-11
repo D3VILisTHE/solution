@@ -1,0 +1,7 @@
+X (25000, 409)
+fold 0 46
+fold 1 88
+fold 2 139
+fold 3 187
+fold 4 238
+{"tag": "base_s5", "argmax": 0.2893, "nested": 0.3807, "args": {"tag": "base_s5", "c": false, "clean": null, "thr": 0.05, "seeds": 5, "leaves": 7, "ff": 0.3, "md": 100, "lr": 0.03, "extra": null}}

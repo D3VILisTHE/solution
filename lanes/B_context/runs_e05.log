@@ -1,0 +1,3 @@
+e05_reg: OOF macro-F1 = 0.3473
+cargo_tran=0.585 tanker_tra=0.450 sanctions_=0.321 at_anchor=0.644 rendezvous=0.255 drifting_b=0.340 trawling=0.624 longlining=0.280 purse_sein=0.715 research_s=0.130 mpa_fishin=0.292 unlicensed=0.210 fuel_trans=0.309 catch_tran=0.287 rescue_ass=0.188 gps_spoofi=0.318 identity_s=0.025 going_dark=0.277
+top feats: B_sog_mean, B_sog_2_5, B_lic_gear, B_sog_std, B_sog_med, B_sog_max, B_sog_8_30, B_straight, B_dcog_abs_mean, B_net_km, B_fishlike_frac, B_vtype, B_sog_0.5_2, B_radius_km, B_sog_0_0.5, B_pc_days_since_last, B_zone_d_first, B_draught_med, B_dcog_abs_med, B_sog_q90, B_ns_0, B_gap_max_rel, B_owner_frac_foc, B_pc_stay_mean_h, B_ns_1

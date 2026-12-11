@@ -1,0 +1,13 @@
+method,oof_macro_f1,note
+lane A_kinematics,0.2796980845167051,
+lane B_context,0.34816064750335823,
+lane C_multiship,0.3506231082346285,
+(a) weighted avg (weights tuned on full OOF),0.3640528054124267,"geom w=(0.7, 0.0, 0.3)"
+(a0) equal-weight arith avg,0.3599461873381127,
+(b) stack LR balanced C=0.1,0.27240758229980466,
+a + per-class weights (nested),0.37897183479506974,
+a0 + per-class weights (nested),0.3723172014933903,
+b + per-class weights (nested),0.36569446391847615,
+lane_A_kinematics + per-class weights (nested),0.38149232799744054,
+lane_B_context + per-class weights (nested),0.3605497998185075,
+lane_C_multiship + per-class weights (nested),0.3681613150027594,

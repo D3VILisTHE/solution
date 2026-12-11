@@ -1,0 +1,50 @@
+n feats 505
+fold 0 0.3374
+fold 1 0.3372
+fold 2 0.3531
+fold 3 0.3476
+fold 4 0.3731
+[e05_ABC] OOF argmax 0.3506 | weights tuned in-sample 0.3760 | nested 0.3683
+cargo_transit          0.543
+tanker_transit         0.470
+sanctions_tanker       0.332
+at_anchor              0.648
+rendezvous_wait        0.312
+drifting_breakdown     0.316
+trawling               0.628
+longlining             0.292
+purse_seining          0.749
+research_survey        0.137
+mpa_fishing            0.326
+unlicensed_fishing     0.233
+fuel_transfer          0.328
+catch_transshipment    0.296
+rescue_assist          0.263
+gps_spoofing           0.332
+identity_swap          0.120
+going_dark             0.304
+B_lic_gear            33995.0
+A_template            26657.0
+A_sogb_2.5_3.5        19169.0
+C_sog_max             17221.0
+A_brg_cog_diff_p90    16245.0
+A_sog_p5              15376.0
+C_loiter_max_h        15038.0
+A_ns7_fishspeed       14297.0
+C_loiter_frac         13282.0
+A_vt_tanker           13233.0
+A_sog_cv              12760.0
+C_mid                 12565.0
+B_sog_0.5_2           12483.0
+A_run_fast_n          12005.0
+A_brg_cog_diff_med    11171.0
+A_ns2_sog_before      10944.0
+A_fishspeed_not7      10770.0
+A_cp_delta            10485.0
+A_sog_dsog_abs         9140.0
+A_cp_ratio             8297.0
+A_elong                8289.0
+C_sog_mean             8015.0
+B_zone_d_first         7642.0
+A_sog_max              7619.0
+A_hull_compact         7429.0

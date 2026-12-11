@@ -1,0 +1,21 @@
+T 1.456 NLL raw 1.3713 calibrated 1.2934
+EM synthetic-shift test: L1 err EM 0.316 vs no-adapt 0.773 vs mean-pred 0.6
+                     pi_train  pi_bob_em  bob_meanpred
+cargo_transit          0.1776     0.0000        0.1587
+tanker_transit         0.1384     0.0000        0.1282
+sanctions_tanker       0.0175     0.0031        0.0178
+at_anchor              0.1135     0.0554        0.1062
+rendezvous_wait        0.0404     0.0000        0.0358
+drifting_breakdown     0.0303     0.0247        0.0387
+trawling               0.1386     0.0000        0.1418
+longlining             0.0834     0.0000        0.0776
+purse_seining          0.0689     0.0341        0.0646
+research_survey        0.0436     0.0000        0.0463
+mpa_fishing            0.0217     0.0000        0.0205
+unlicensed_fishing     0.0283     0.0000        0.0203
+fuel_transfer          0.0254     0.0057        0.0248
+catch_transshipment    0.0238     0.1561        0.0447
+rescue_assist          0.0039     0.0339        0.0095
+gps_spoofing           0.0184     0.0000        0.0177
+identity_swap          0.0031     0.6165        0.0073
+going_dark             0.0232     0.0706        0.0394

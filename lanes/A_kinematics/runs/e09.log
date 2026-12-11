@@ -1,0 +1,60 @@
+X (25000, 381)
+fold 0 it 106 f1 0.2533 202s
+fold 1 it 95 f1 0.2529 387s
+fold 2 it 97 f1 0.2728 582s
+fold 3 it 106 f1 0.2653 799s
+fold 4 it 131 f1 0.2904 1030s
+{
+ "tag": "e09_cat_bctx",
+ "raw": 0.2664,
+ "nested_w": 0.3724,
+ "insample_w": 0.377,
+ "iters": [
+  106,
+  95,
+  97,
+  106,
+  131
+ ],
+ "nfeat": 381,
+ "per_class": {
+  "cargo_transit": 0.598,
+  "tanker_transit": 0.518,
+  "sanctions_tanker": 0.322,
+  "at_anchor": 0.59,
+  "rendezvous_wait": 0.383,
+  "drifting_breakdown": 0.263,
+  "trawling": 0.661,
+  "longlining": 0.304,
+  "purse_seining": 0.677,
+  "research_survey": 0.193,
+  "mpa_fishing": 0.312,
+  "unlicensed_fishing": 0.188,
+  "fuel_transfer": 0.323,
+  "catch_transshipment": 0.289,
+  "rescue_assist": 0.306,
+  "gps_spoofing": 0.32,
+  "identity_swap": 0.165,
+  "going_dark": 0.294
+ },
+ "weights": [
+  3.49,
+  3.49,
+  1.0,
+  1.455,
+  1.0,
+  1.0,
+  2.117,
+  1.649,
+  1.0,
+  1.868,
+  0.882,
+  1.284,
+  0.607,
+  1.0,
+  0.607,
+  1.0,
+  1.0,
+  1.0
+ ]
+}

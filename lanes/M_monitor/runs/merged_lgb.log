@@ -1,0 +1,7 @@
+features 504 cats ['C_vessel_type', 'C_p_type']
+fold 0 argmaxF1 0.3378 62s
+fold 1 argmaxF1 0.3432 66s
+fold 2 argmaxF1 0.3504 69s
+fold 3 argmaxF1 0.3496 54s
+fold 4 argmaxF1 0.3852 62s
+OOF argmax macro-F1 0.354387732424672
